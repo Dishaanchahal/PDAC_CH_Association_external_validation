@@ -2,7 +2,7 @@
 #### In this project I replicate and extend the results from study from Dr. Harshabadh Singh's lab' paper in JCO Precision Oncology Journal.
 Link for the paper - https://pubmed.ncbi.nlm.nih.gov/43024846/
 PMID: 43024846
-# Here is the video of me explaining the Project - https://drive.google.com/file/d/1xhzzZ7vMFrWSqxivYnOCvcN0K5Ybl8rA/view
+# Here is a video of me explaining the Project - https://drive.google.com/file/d/1xhzzZ7vMFrWSqxivYnOCvcN0K5Ybl8rA/view
 #### The data used for this project was downloaded from the cBio portal
 #### Links for data -
 https://www.cbioportal.org/study/summary?id=pdac_msk_2024
